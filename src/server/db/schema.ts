@@ -147,8 +147,8 @@ export const rules = pgTable(
     /** Optional link button appended to the DM (generic template). */
     dmButtonTitle: text("dm_button_title"),
     dmButtonUrl: text("dm_button_url"),
-    /** Only DM a given commenter once per rule. */
-    oncePerUser: boolean("once_per_user").notNull().default(true),
+    /** Send a DM for every new eligible comment, including repeat commenters. */
+    oncePerUser: boolean("once_per_user").notNull().default(false),
     /**
      * Follow gate: the Private Reply asks the commenter to follow and carries a postback button;
      * the real DM (dmMessage + link) is sent only after the follow is confirmed.
