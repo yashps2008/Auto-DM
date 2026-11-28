@@ -67,7 +67,7 @@ export const EMPTY_RULE: RuleFormValues = {
   followGateMessage: "",
   followGateButtonTitle: "",
   followGateRetryMessage: "",
-  oncePerUser: true,
+  oncePerUser: false,
   priority: 0,
   isActive: true,
 };
